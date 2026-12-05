@@ -1,7 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
-  title: "Solo Soft Open Technical Reference"
+  title: Solo Soft Open Technical Reference
   structure:
     - type: space
       key: open-reference
