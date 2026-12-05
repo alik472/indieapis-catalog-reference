@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: "IndieAPIs 96-API & MCP Reference"
+  structure:
+    - type: space
+      key: indieapis-docs
+      title: Documentation
+      path: docs
+      default: true
+      content:
+        directory: ./
