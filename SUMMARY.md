@@ -35,3 +35,10 @@
 * [IndieAPIs Overview](indieapis/README.md)
 * [Unified MCP Gateway & 96-API Catalog](indieapis/mcp-gateway-and-catalog.md)
 * [Hard Spend Caps for AI Agents](indieapis/hard-spend-caps-for-ai-agents.md)
+
+## FlashSlides — PPTX, YouTube-to-PPT & MCP
+
+* [FlashSlides Overview](flashslides/README.md)
+* [YouTube, Word & PDF to PowerPoint Workflows](flashslides/youtube-and-docs-to-pptx-workflows.md)
+* [REST API & Streamable HTTP MCP Server Guide](flashslides/rest-api-and-mcp-server-guide.md)
+* [Presentation Templates & Deck Blueprints](flashslides/presentation-templates-and-deck-blueprints.md)
