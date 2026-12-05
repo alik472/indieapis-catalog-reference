@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IndieAPIs — 96 Live REST APIs & Dynamic MCP Gateway Reference (2026)</title>
+<meta name="description" content="One API key, 96 production REST APIs, dynamic Streamable HTTP MCP server, npx CLI, and atomic hard monthly spend caps ($0 runaway agent bills).">
+<link rel="canonical" href="https://alik472.github.io/indieapis-catalog-reference/">
+<style>
+  :root { --bg:#0b1020; --card:#131a2e; --border:#24304d; --text:#eef2ff; --muted:#9fb0d0; --accent:#38bdf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:960px; margin:0 auto; padding:40px 20px 72px; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 12px; }
+  .lead { color:var(--muted); font-size:1.03rem; margin:0 0 26px; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:34px; }
+  .btn { display:inline-block; padding:10px 17px; border-radius:8px; text-decoration:none; font-weight:600; font-size:0.94rem; }
+  .btn-primary { background:var(--accent); color:#061220; }
+  .btn-secondary { background:var(--card); color:var(--text); border:1px solid var(--border); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-bottom:34px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:19px; }
+  .card h2 { margin:0 0 8px; font-size:1.08rem; color:#fff; }
+  .card p { margin:0 0 12px; color:var(--muted); font-size:0.92rem; }
+  .card a { color:var(--accent); text-decoration:none; font-weight:600; font-size:0.9rem; }
+  pre { background:#070b15; border:1px solid var(--border); padding:15px; border-radius:10px; overflow-x:auto; font-size:0.85rem; color:#cbd5e1; }
+  footer { margin-top:40px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:0.87rem; }
+  footer a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>IndieAPIs — 96 REST APIs & Dynamic MCP Gateway Reference</h1>
+  <p class="lead">One unified API key, live playgrounds, native Streamable HTTP MCP (indieapis.com/mcp), and atomic hard monthly spend caps with $0 overage risk.</p>
+  <div class="cta-row"><a class="btn btn-primary" href="https://indieapis.com/">Browse 96 Live APIs</a><a class="btn btn-secondary" href="https://indieapis.com/docs">MCP & REST Docs</a><a class="btn btn-secondary" href="https://indieapis.com/publish">Publish Your API</a><a class="btn btn-secondary" href="https://github.com/alik472/indieapis-mcp-quickstart">MCP Quickstart Repo</a></div>
+  <div class="grid"><div class="card"><h2>Dynamic Streamable HTTP MCP</h2><p>Connect Claude Desktop, Claude Code, Cursor, or Windsurf to 96 APIs with one JSON block.</p><a href="https://github.com/alik472/indieapis-catalog-reference/blob/main/docs/mcp-gateway-and-catalog.md">MCP Setup Guide &rarr;</a></div><div class="card"><h2>Atomic Hard Spend Caps</h2><p>Strict HTTP 429 cutoff at 100% monthly quota—zero surprise bills from runaway AI agent loops.</p><a href="https://github.com/alik472/indieapis-catalog-reference/blob/main/docs/hard-spend-caps-for-ai-agents.md">Read Safety Guide &rarr;</a></div><div class="card"><h2>First-Party Flagship APIs</h2><p>Global Football Data (1,800+ leagues), SoloCatalog OEM Parts, VinCode VIN, IndexMyWebsite & more.</p><a href="https://indieapis.com/football-api/leagues">Explore Football API &rarr;</a></div><div class="card"><h2>Downloadable Cheat Sheets</h2><p>Printable developer reference PDFs for MCP setup, CLI commands, and spend-cap architecture.</p><a href="https://github.com/alik472/indieapis-catalog-reference/tree/main/pdfs">Download PDFs &rarr;</a></div></div>
+  <h2>Zero-Dependency CLI Quickstart</h2><pre>export INDIEAPIS_API_KEY="ia_live_your_key_here"
+npx indieapis apis
+npx indieapis call global-football-data /leagues --param country=England</pre>
+  <footer>Maintained by <a href="https://indieapis.com/">IndieAPIs</a> · <a href="https://indieapis.com/docs">Docs</a> · <a href="https://indieapis.com/llms.txt">llms.txt</a> · <a href="https://github.com/alik472/indieapis-mcp-quickstart">MCP Quickstart</a> · <a href="https://github.com/alik472/indieapis-catalog-reference">Catalog Repo</a></footer>
+</div>
+</body>
+</html>
