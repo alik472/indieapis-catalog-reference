@@ -2,6 +2,15 @@
 
 * [Solo Soft Open Reference Hub](README.md)
 
+## ExactVIN — VIN Check & Auction Reference
+
+* [ExactVIN Overview](exactvin/README.md)
+* [Public MCP Server Documentation](exactvin/mcp-server.md)
+* [17-Digit VIN Decoder & Model Year Chart](exactvin/vin-year-chart-and-check-digit.md)
+* [Verified NHTSA WMI Reference (35 Makes)](exactvin/wmi-reference.md)
+* [2026 Copart & IAAI Buyer Fees & Import Duties](exactvin/copart-iaai-fees-2026.md)
+* [US State VIN Checks & Salvage Title Rules (32 States)](exactvin/state-vin-checks.md)
+
 ## VinCode — VIN & Auction Reference
 
 * [VinCode Overview](vincode/README.md)
